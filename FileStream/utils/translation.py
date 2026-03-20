@@ -18,7 +18,7 @@ class LANG(object):
 <b><i><blockquote>👋 Yoo !! {}</blockquote></i></b>
 <b><i><blockquote>I’ᴍ A Tᴇʟᴇɢʀᴀᴍ Fɪʟᴇ Sᴛʀᴇᴀᴍɪɴɢ Bᴏᴛ.\nPʀᴏᴠɪᴅɪɴɢ Iɴsᴛᴀɴᴛ Sᴛʀᴇᴀᴍɪɴɢ Aɴᴅ Dɪʀᴇᴄᴛ Dᴏᴡɴʟᴏᴀᴅ Lɪɴᴋs 🖇️</i></b>\n
 <b><i>Fᴜʟʟʏ Oᴘᴛɪᴍɪᴢᴇᴅ Fᴏʀ Bᴏᴛʜ Cʜᴀɴɴᴇʟs Aɴᴅ Pʀɪᴠᴀᴛᴇ Cʜᴀᴛs 🧩</i></b>\n
-<b><i>💕 @{}</i></b></blockquote>"""
+<b><i>💕 Iғ Nᴏᴛ Wᴏʀᴋɪɴɢ Usᴇ Tʜɪs @FileToLinkOBot </i></b></blockquote>"""
 
     HELP_TEXT = """
 <b><i>➠ Aᴅᴅ Mᴇ As Aɴ Aᴅᴍɪɴ Iɴ Cʜᴀɴɴᴇʟ</i></b>
